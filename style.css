@@ -37,6 +37,21 @@
     font-size: 18px;
     margin: 0;
   }
+  .userInfo img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    margin-bottom: 10px;
+  }
+  #loader {
+    margin: 20px 0;
+  }
+  #loader p {
+    color: #e8e4d8;
+    font-weight: bold;
+  }
   #btn {
     background: transparent;
     color: #8f8b80;
